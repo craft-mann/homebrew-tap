@@ -1,6 +1,6 @@
 cask "wisemann" do
-  version "0.2.2"
-  sha256 "578b3048b79784b59110c7803b6f92a8924771050f99bbffa4b3516c07a584f0"
+  version "0.2.3"
+  sha256 "fac061ab8df28fe6a6facee1206aee8d79ab95990cd2b52ff04d5a061d4efd2c"
 
   url "https://github.com/craft-mann/wisemann/releases/download/v#{version}/WiseMann-#{version}-arm64.dmg"
   name "WiseMann"
