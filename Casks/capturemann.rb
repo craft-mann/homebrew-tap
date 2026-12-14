@@ -1,9 +1,9 @@
 cask "capturemann" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.3.9"
-  sha256 arm:   "180371098dc235459c5874dcce09325627135579df2a05e91d838be7e47d4327",
-         intel: "912cf76aca52bc80a460a67599dad5cff16d887062df7ef516043d998144b1ff"
+  version "0.4.0"
+  sha256 arm:   "42bd9735deb04bfbf8b4f693ca3a90fe44f46bddd2ec0847b5a411d4bee2cf7c",
+         intel: "c16ae0ae8ca1e64e3f4bbfc264a3c059c9c5a2a23ea9f6fe73bc4ccbb8222869"
 
   url "https://github.com/craft-mann/capturemann/releases/download/v#{version}/CaptureMann-v#{version}-macos-#{arch}.dmg"
   name "CaptureMann"
